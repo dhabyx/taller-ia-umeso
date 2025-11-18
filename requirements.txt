@@ -1,0 +1,7 @@
+requests
+numpy
+scikit_learn
+pillow
+torch
+torchvision
+matplotlib
